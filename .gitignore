@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+catboost_info/
+data/
+*.csv
+*.parquet
+
+.vscode/
+.idea/
+.history/
+.DS_Store
+Thumbs.db
